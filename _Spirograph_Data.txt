@@ -1,0 +1,17 @@
+Spirograph Einstellungen
+
+Spirograph Port = COM10
+
+gearing_Motor1 = 0.16
+gearing_Motor2 = 0.16
+gearing_Motor3 = 0.0533333333333333
+(Anzahl Zaehne des Dreh-/Zeichentellers geteilt durch Zaehne des Zahnrads)
+
+steps_per_rev_Motor1 = 800
+steps_per_rev_Motor2 = 800
+steps_per_rev_Motor3 = 3200
+
+window_height = 600
+(bezieht sich nur auf die Fensterhoehe der Spirographenkurve)
+
+zoom = 1.5
